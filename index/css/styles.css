@@ -12,11 +12,64 @@ html {
 
 body {
   font-size: 1.6rem;
+  background-image: url("../img/background.jpg");
 }
 
 img {
   max-width: 100%;
 }
 
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+}
 
+.nav-items{
+  display: flex;
+  column-gap: 3ch;
+  padding-left: 50ch;
+}
+
+.nav-items li{
+  list-style: none;
+}
+
+
+.navbar a{
+  text-decoration: none;
+  color: white;  
+}
+
+
+.Cartas{
+  display: flex;
+  align-items: center;
+  column-gap: 4ch;
+}
+
+.cartaxcarta{
+
+}
+
+.nuestrosproductos{
+  display: flex;
+  flex-direction: column;
+}
+
+.nuestrosproductos img{
+  width: 500px;
+}
+
+.nuestrosproductos h2{
+  display: flex;
+  justify-content: center;
+  padding-bottom: 3ch;
+  padding-left: 40ch;
+}
+
+.footerManga{
+  display: flex;
+}
 
